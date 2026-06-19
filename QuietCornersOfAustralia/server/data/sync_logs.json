@@ -1,0 +1,146 @@
+[
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:30:02.564Z",
+    "id": 1781850602564
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:30:02.030Z",
+    "id": 1781850602030
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:30:00.996Z",
+    "id": 1781850600996
+  },
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:11:03.756Z",
+    "id": 1781849463756
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:11:02.595Z",
+    "id": 1781849462595
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:11:01.904Z",
+    "id": 1781849461904
+  },
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:00:02.004Z",
+    "id": 1781848802004
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:00:01.521Z",
+    "id": 1781848801521
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T06:00:00.933Z",
+    "id": 1781848800933
+  },
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:37.535Z",
+    "id": 1781848417535
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:36.929Z",
+    "id": 1781848416929
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:36.410Z",
+    "id": 1781848416410
+  },
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:30.667Z",
+    "id": 1781848410667
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:30.153Z",
+    "id": 1781848410153
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:53:29.665Z",
+    "id": 1781848409665
+  },
+  {
+    "room_id": 3,
+    "room_name": "Double Room B",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:45:51.249Z",
+    "id": 1781847951249
+  },
+  {
+    "room_id": 2,
+    "room_name": "Double Room A",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:45:50.669Z",
+    "id": 1781847950669
+  },
+  {
+    "room_id": 1,
+    "room_name": "Single Room",
+    "status": "success",
+    "events_count": 0,
+    "synced_at": "2026-06-19T05:45:50.111Z",
+    "id": 1781847950111
+  }
+]

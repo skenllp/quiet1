@@ -1,0 +1,86 @@
+[
+  {
+    "room_slug": "single",
+    "tier": "nightly",
+    "nightly_rate": 100,
+    "weekly_rate": null,
+    "saving": 0
+  },
+  {
+    "room_slug": "single",
+    "tier": "short",
+    "nightly_rate": null,
+    "weekly_rate": 420,
+    "saving": 280
+  },
+  {
+    "room_slug": "single",
+    "tier": "long",
+    "nightly_rate": null,
+    "weekly_rate": 350,
+    "saving": 350
+  },
+  {
+    "room_slug": "single",
+    "tier": "vlong",
+    "nightly_rate": null,
+    "weekly_rate": 280,
+    "saving": 420
+  },
+  {
+    "room_slug": "double2",
+    "tier": "nightly",
+    "nightly_rate": 160,
+    "weekly_rate": null,
+    "saving": 0
+  },
+  {
+    "room_slug": "double2",
+    "tier": "short",
+    "nightly_rate": null,
+    "weekly_rate": 672,
+    "saving": 448
+  },
+  {
+    "room_slug": "double2",
+    "tier": "long",
+    "nightly_rate": null,
+    "weekly_rate": 560,
+    "saving": 560
+  },
+  {
+    "room_slug": "double2",
+    "tier": "vlong",
+    "nightly_rate": null,
+    "weekly_rate": 448,
+    "saving": 672
+  },
+  {
+    "room_slug": "double1",
+    "tier": "nightly",
+    "nightly_rate": 120,
+    "weekly_rate": null,
+    "saving": 0
+  },
+  {
+    "room_slug": "double1",
+    "tier": "short",
+    "nightly_rate": null,
+    "weekly_rate": 504,
+    "saving": 336
+  },
+  {
+    "room_slug": "double1",
+    "tier": "long",
+    "nightly_rate": null,
+    "weekly_rate": 420,
+    "saving": 420
+  },
+  {
+    "room_slug": "double1",
+    "tier": "vlong",
+    "nightly_rate": null,
+    "weekly_rate": 336,
+    "saving": 504
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Single Room",
+    "slug": "single",
+    "nightly_rate": 100,
+    "byo_discount": 25,
+    "ical_url": "https://www.airbnb.com.au/calendar/ical/1710639122589263458.ics?t=5f65b7a8e7994a4d9d25376d5c45e7fb"
+  },
+  {
+    "id": 2,
+    "name": "Double Room A",
+    "slug": "doubleA",
+    "nightly_rate": 160,
+    "byo_discount": 35,
+    "ical_url": "https://www.airbnb.com.au/calendar/ical/1710684737054424829.ics?t=f509531f49014ad69384420036154e20"
+  },
+  {
+    "id": 3,
+    "name": "Double Room B",
+    "slug": "doubleB",
+    "nightly_rate": 120,
+    "byo_discount": 35,
+    "ical_url": "https://www.airbnb.com.au/calendar/ical/1710687048646784613.ics?t=1332e77875754e418bf7b78c05d20604"
+  }
+]
